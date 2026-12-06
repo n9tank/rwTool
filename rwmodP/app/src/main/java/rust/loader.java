@@ -166,6 +166,7 @@ public class loader extends IoWriter implements Callable,Runnable,Comparable {
      }
     }
     int i=str.length();
+    if(i==0)continue;
     if (str.charAt(0) == '[' && str.indexOf(']', 1) == --i) {
      if (str.startsWith("comment_", 1))last = null;
      else {
